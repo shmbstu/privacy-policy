@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Ukil Khata</title>
+<style>
+  :root { --bg:#fbfbfd; --fg:#1c1b1f; --muted:#5f5f68; --card:#fff; --line:#e3e3e8; --accent:#00796b; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141418; --fg:#e8e8ec; --muted:#a3a3ad; --card:#1d1d23; --line:#2e2e36; --accent:#4db6ac; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:16px/1.6 -apple-system, "Segoe UI", Roboto, "Noto Sans Bengali", "Nirmala UI", Arial, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:28px; line-height:1.25; margin:0 0 4px; }
+  h2 { font-size:19px; margin:32px 0 8px; }
+  hr { border:0; border-top:1px solid var(--line); margin:48px 0 24px; }
+  .muted { color:var(--muted); font-size:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin:16px 0; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="muted">Ukil Khata – উকিল খাতা (Android package <code>com.sh_it.ukilkhata</code>) and its client pages<br>
+  Developer: SH_IT · Effective date: 26 December 2026 · <a href="#bn">বাংলায় পড়ুন</a></p>
+
+  <div class="card">
+    <strong>In short:</strong> an advocate's cases are kept encrypted on the advocate's own phone. There is no account, no ads and
+    no analytics. The app uses the internet only for two features that the advocate turns on: a client's online page, which we
+    store in a form that we cannot read, and automatic SMS, which go directly from the phone to the advocate's own SMS company.
+  </div>
+
+  <h2>1. What stays on the phone</h2>
+  <p>Cases, court dates and orders, names, phone numbers and email addresses of clients, names of other parties, fees, payments,
+  bills, costs, legal notices, notes, photos and documents, and the advocate's own name, phone and chamber. This data is encrypted on
+  the phone and opens only with the PIN, the fingerprint (if turned on) or the recovery code. We do not receive it. Android's cloud
+  backup is turned off for this app.</p>
+
+  <h2>2. A client's online page (off unless turned on for a case)</h2>
+  <p>The advocate can turn on a page for one case, so that the client can see its dates. The page contains the case number and type, court,
+  names of the parties, client's name, next date and purpose, and the advocate's name, phone and chamber. The advocate chooses whether past dates and
+  orders, and the fee and payments, are also shown. Notes, documents and the client's phone number are never included.</p>
+  <p>The page is encrypted on the phone (AES-256) before it is sent. The key is only in the secret link or code that the advocate
+  gives to the client. Our web server stores the encrypted page, a random-looking page number and a check value for the write key.
+  It does not receive the key when the client opens the link, so we cannot read the stored page. <strong>Anyone who has the link can
+  open the page,</strong> so it must be kept secret.</p>
+  <p>When the advocate ends the page or deletes the case, the app deletes the encrypted page from our server at the next connection; a small mark without any case
+  data stays for up to about 3 years so that the old link cannot come back. A page that the app has not renewed for 120 days is deleted automatically.
+  Backups made by the hosting company may keep encrypted copies for a short time longer.</p>
+  <p>Like every website, the web server may record technical details of a visit, such as IP address, time and browser type, for
+  security and troubleshooting. The client pages use no cookies, no ads and no tracking. The code is kept in the browser tab until
+  it is closed or the client logs out.</p>
+
+  <h2>3. Automatic SMS (off unless turned on)</h2>
+  <p>The advocate can connect an own account at the SMS company Alpha SMS (sms.bd, address api.sms.net.bd). The app then sends the
+  client's phone number and the text of the SMS directly to that company over an encrypted connection. The text normally contains the
+  client's name, case number, date, court, and the advocate's name and phone. The SMS company and the mobile operators can read SMS and
+  handle them under their own rules. Neither the texts nor the account's API key are sent to us.</p>
+
+  <h2>4. Messages, printing, backups and copies</h2>
+  <p>When the advocate taps WhatsApp, SMS, email or call, the app opens the phone's own app with the text filled in, and the advocate
+  decides whether to send it. Prints and PDFs go through Android's print service. A backup file is encrypted with a password chosen by the
+  advocate and is saved where the advocate chooses, for example in Google Drive. After that, the rules of those apps and services apply.</p>
+
+  <h2>5. Permissions</h2>
+  <ul>
+    <li><strong>Internet:</strong> only for the two features in sections 2 and 3.</li>
+    <li><strong>Notifications:</strong> hearing reminders. They show only the number of hearings, never names.</li>
+    <li><strong>Fingerprint:</strong> optional unlocking. Android checks the fingerprint; the app never receives it.</li>
+    <li><strong>Start after restart:</strong> sets the reminders again after the phone restarts.</li>
+    <li><strong>Hide overlays:</strong> stops other apps from drawing over the app.</li>
+  </ul>
+  <p>Photos are taken with the phone's camera app, and files and contacts are chosen in Android's own screens, so the app does not get
+  access to the whole gallery, all files or all contacts.</p>
+
+  <h2>6. Sale and sharing</h2>
+  <p>We do not sell data and do not use it for advertising. Apart from the hosting company, which stores the encrypted pages for us, and the
+  SMS company chosen by the advocate, the app gives data to nobody.</p>
+
+  <h2>7. Deleting data</h2>
+  <p>Any case, bill, notice, document or payment can be deleted in the app. Uninstalling the app deletes everything on the phone. <strong>End
+  online pages before uninstalling;</strong> otherwise the encrypted copy is deleted by itself after 120 days. A client who wants something corrected or
+  removed should ask the advocate, because only the advocate can find and open the case.</p>
+
+  <h2>8. Children</h2>
+  <p>The app is a work tool for advocates and is not meant for children.</p>
+
+  <h2>9. Changes and contact</h2>
+  <p>If the way data is used changes, this page and its date are updated before that version is published.
+  Questions: <a href="mailto:sh7886@gmail.com">sh7886@gmail.com</a> (SH_IT).</p>
+
+  <hr>
+  <section id="bn" lang="bn">
+  <h1>গোপনীয়তা নীতি</h1>
+  <p class="muted">উকিল খাতা (Ukil Khata) ও মক্কেলের অনলাইন পাতা · ডেভেলপার: SH_IT · কার্যকর: ২৬ ডিসেম্বর ২০২৬</p>
+  <div class="card"><strong>সংক্ষেপে:</strong> আইনজীবীর সব মামলা তাঁর নিজের ফোনে তালাবদ্ধ (এনক্রিপ্ট) থাকে। কোনো অ্যাকাউন্ট, বিজ্ঞাপন বা
+  অ্যানালিটিক্স নেই। অ্যাপ শুধু দুটি কাজে ইন্টারনেট ব্যবহার করে, তা-ও আইনজীবী চালু করলে: মক্কেলের অনলাইন পাতা, যা আমরা পড়তে পারি না,
+  আর অটোমেটিক SMS, যা ফোন থেকে সরাসরি আইনজীবীর নিজের SMS কোম্পানিতে যায়।</div>
+
+  <h2>১. যা শুধু ফোনে থাকে</h2>
+  <p>মামলা, তারিখ ও আদেশ, মক্কেলের নাম, ফোন ও ইমেইল, অপর পক্ষের নাম, ফি, জমা, বিল, খরচ, লিগ্যাল নোটিশ, নোট, ছবি ও কাগজপত্র, এবং আইনজীবীর নিজের
+  নাম, ফোন ও চেম্বার। এসব ফোনে এনক্রিপ্ট করা থাকে; খুলতে PIN, আঙুলের ছাপ (চালু করলে) বা উদ্ধার কোড লাগে। আমরা এসব পাই না। এই অ্যাপের জন্য
+  অ্যান্ড্রয়েডের ক্লাউড ব্যাকআপ বন্ধ।</p>
+
+  <h2>২. মক্কেলের অনলাইন পাতা (মামলা ধরে চালু করতে হয়)</h2>
+  <p>পাতায় থাকে মামলার নম্বর ও ধরন, আদালত, দুই পক্ষ ও মক্কেলের নাম, পরবর্তী তারিখ ও বিষয়, আর আইনজীবীর নাম, ফোন ও চেম্বার। আগের তারিখ ও আদেশ এবং ফি ও জমা
+  দেখানো হবে কি না, আইনজীবী ঠিক করেন। নোট, কাগজপত্র ও মক্কেলের ফোন নম্বর কখনো যায় না।</p>
+  <p>পাতাটি ফোনেই AES-256 দিয়ে এনক্রিপ্ট হয়ে তারপর যায়। চাবি থাকে শুধু মক্কেলকে দেওয়া গোপন লিংক বা কোডে। আমাদের সার্ভারে থাকে এনক্রিপ্ট করা পাতা, একটি
+  এলোমেলো নম্বর ও লেখার অনুমতি যাচাইয়ের একটি মান। চাবি সার্ভারে আসে না, তাই জমা থাকা পাতা আমরা পড়তে পারি না। <strong>যার কাছে লিংক আছে সে-ই পাতাটি খুলতে পারে,</strong> তাই লিংক গোপন রাখুন।</p>
+  <p>আইনজীবী পাতা বন্ধ করলে বা মামলা মুছলে পরের ইন্টারনেট সংযোগে সার্ভারের পাতাও মুছে যায়। পুরোনো লিংক যেন ফিরে না আসে, সেজন্য মামলার তথ্য ছাড়া একটি ছোট চিহ্ন
+  প্রায় ৩ বছর পর্যন্ত থাকে। ১২০ দিন হালনাগাদ না হলে পাতা নিজে থেকে মুছে যায়। হোস্টিং কোম্পানির ব্যাকআপে এনক্রিপ্ট করা কপি আরও কিছুদিন থাকতে পারে।</p>
+  <p>সব ওয়েবসাইটের মতো সার্ভার নিরাপত্তার জন্য IP ঠিকানা, সময় ও ব্রাউজারের ধরনের মতো কারিগরি তথ্য লিখে রাখতে পারে। পাতায় কোনো কুকি, বিজ্ঞাপন বা ট্র্যাকিং নেই। ব্রাউজারের ট্যাব বন্ধ করা বা
+  বের হওয়া পর্যন্ত কোডটি সেই ট্যাবে থাকে।</p>
+
+  <h2>৩. অটোমেটিক SMS (চালু করতে হয়)</h2>
+  <p>আইনজীবী Alpha SMS (sms.bd, ঠিকানা api.sms.net.bd) কোম্পানির নিজের অ্যাকাউন্ট যুক্ত করতে পারেন। তখন মক্কেলের ফোন নম্বর ও SMS-এর লেখা এনক্রিপ্ট করা সংযোগে
+  সরাসরি সেই কোম্পানিতে যায়। লেখায় সাধারণত মক্কেলের নাম, মামলা নম্বর, তারিখ, আদালত এবং আইনজীবীর নাম ও ফোন থাকে। SMS কোম্পানি ও মোবাইল কোম্পানি SMS পড়তে পারে এবং
+  নিজেদের নিয়মে তা ব্যবহার করে। SMS-এর লেখা বা API key আমাদের কাছে আসে না।</p>
+
+  <h2>৪. মেসেজ, প্রিন্ট ও ব্যাকআপ</h2>
+  <p>WhatsApp, SMS, ইমেইল বা ফোন বোতাম চাপলে ফোনের নিজের অ্যাপ খোলে; পাঠাবেন কি না আইনজীবী ঠিক করেন। প্রিন্ট ও PDF অ্যান্ড্রয়েডের প্রিন্ট সেবা দিয়ে হয়।
+  ব্যাকআপ ফাইল আইনজীবীর দেওয়া পাসওয়ার্ডে এনক্রিপ্ট হয়ে তাঁর বেছে নেওয়া জায়গায় থাকে। এরপর সেই অ্যাপ বা সেবার নিয়ম চলে।</p>
+
+  <h2>৫. পারমিশন</h2>
+  <ul><li>ইন্টারনেট: শুধু ২ ও ৩ নম্বরের কাজে।</li><li>নোটিফিকেশন: শুনানি মনে করাতে, শুধু সংখ্যা, নাম নয়।</li>
+  <li>আঙুলের ছাপ: ইচ্ছা হলে খোলার জন্য। যাচাই করে অ্যান্ড্রয়েড, অ্যাপ ছাপ পায় না।</li><li>ফোন চালু হলে শুরু: রিমাইন্ডার আবার ঠিক করতে।</li>
+  <li>অন্য অ্যাপের ওপর আঁকা বন্ধ: স্ক্রিন সুরক্ষায়।</li></ul>
+  <p>ছবি ফোনের ক্যামেরা অ্যাপে তোলা হয়, ফাইল ও কন্টাক্ট অ্যান্ড্রয়েডের পাতায় বাছা হয়। তাই অ্যাপ পুরো গ্যালারি, সব ফাইল বা সব কন্টাক্ট দেখতে পায় না।</p>
+
+  <h2>৬. বিক্রি ও শেয়ার</h2>
+  <p>আমরা তথ্য বিক্রি করি না, বিজ্ঞাপনেও ব্যবহার করি না। এনক্রিপ্ট করা পাতা রাখার হোস্টিং কোম্পানি ও আইনজীবীর বেছে নেওয়া SMS কোম্পানি ছাড়া অ্যাপ কাউকে তথ্য দেয় না।</p>
+
+  <h2>৭. তথ্য মুছে ফেলা</h2>
+  <p>অ্যাপেই যেকোনো মামলা, বিল, নোটিশ, কাগজ বা জমা মোছা যায়। অ্যাপ আনইনস্টল করলে ফোনের সব তথ্য মুছে যায়। <strong>তার আগে অনলাইন পাতাগুলো বন্ধ করুন;</strong> না করলে
+  এনক্রিপ্ট করা কপি ১২০ দিন পর নিজে থেকে মুছবে। মক্কেল কোনো তথ্য ঠিক করাতে বা মুছতে চাইলে আইনজীবীকে বলবেন, কারণ শুধু তিনিই মামলাটি খুলতে পারেন।</p>
+
+  <h2>৮. শিশু</h2>
+  <p>অ্যাপটি আইনজীবীদের কাজের জন্য, শিশুদের জন্য নয়।</p>
+
+  <h2>৯. পরিবর্তন ও যোগাযোগ</h2>
+  <p>তথ্য ব্যবহারের নিয়ম বদলালে সেই সংস্করণ প্রকাশের আগেই এই পাতা ও তারিখ বদলানো হবে। প্রশ্ন থাকলে: <a href="mailto:sh7886@gmail.com">sh7886@gmail.com</a> (SH_IT)।</p>
+  </section>
+</main>
+</body>
+</html>
